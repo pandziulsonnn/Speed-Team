@@ -1,7 +1,7 @@
 {
   "server": "Administracja SPEED",
-  "updated_at": "28.11.2026 23:03",
-  "count": 5,
+  "updated_at": "29.11.2026 10:49",
+  "count": 4,
   "members": [
     {
       "id": "459104693965029388",
@@ -24,14 +24,6 @@
       "name": "skacowany1",
       "username": "skacowany3",
       "avatar": "https://cdn.discordapp.com/avatars/1060219230924058706/2e4da197c6b55acf69171b8e8617ebad.png?size=256",
-      "role": "SPEED Team",
-      "color": "#a9c9ff"
-    },
-    {
-      "id": "462215468145704961",
-      "name": "speed",
-      "username": "pbxgang",
-      "avatar": "https://cdn.discordapp.com/guilds/1410778740543455324/users/462215468145704961/avatars/43d27df53cf300ce17a6ca9de35771ce.png?size=256",
       "role": "SPEED Team",
       "color": "#a9c9ff"
     },
