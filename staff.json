@@ -1,13 +1,29 @@
 {
   "server": "Administracja SPEED",
-  "updated_at": "29.11.2026 10:49",
-  "count": 4,
+  "updated_at": "29.11.2026 16:39",
+  "count": 6,
   "members": [
     {
       "id": "459104693965029388",
       "name": "!Mxteuszek",
       "username": "mxteuszek.",
       "avatar": "https://cdn.discordapp.com/avatars/459104693965029388/a_508ef2198be641123fbc3cc085951199.gif?size=256",
+      "role": "SPEED Team",
+      "color": "#a9c9ff"
+    },
+    {
+      "id": "824934319368699904",
+      "name": "Diabelo",
+      "username": "diabelo_sx",
+      "avatar": "https://cdn.discordapp.com/avatars/824934319368699904/a_f209f8072d86d2f33b2f3362ecdef2b7.gif?size=256",
+      "role": "SPEED Team",
+      "color": "#a9c9ff"
+    },
+    {
+      "id": "597703894818357250",
+      "name": "kyzio",
+      "username": "kyzio2",
+      "avatar": "https://cdn.discordapp.com/avatars/597703894818357250/2d6268e65ab1d5629f6bcc6b3964f78e.png?size=256",
       "role": "SPEED Team",
       "color": "#a9c9ff"
     },
