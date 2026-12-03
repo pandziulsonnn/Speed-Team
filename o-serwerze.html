@@ -20,8 +20,8 @@
 }
 .gallery-track{display:flex;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;list-style:none;padding:0;margin:0;border-radius:var(--radius);background:var(--panel)}
 .gallery-track::-webkit-scrollbar{display:none}
-.gallery-track li{flex:0 0 100%;min-width:0;scroll-snap-align:start}
-.gallery-track img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+.gallery-track > li{flex:0 0 100%;min-width:0;scroll-snap-align:start}
+#player-photos > li > img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
 .gallery-status{margin:0;padding:24px;color:var(--muted);text-align:center}
 
 .changelog{margin-top:42px}
@@ -79,10 +79,19 @@
 .changelog-more a{color:var(--white);text-decoration:underline;text-underline-offset:3px}
 .changelog-more a:hover{color:var(--red)}
 .server-events{margin-top:42px}
-.server-events-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;list-style:none;padding:0;margin:16px 0 0}
+.server-events .gallery-stage{margin-top:16px}
+.server-events-list{background:transparent}
 .server-event{min-width:0;overflow:hidden}
-.server-event > img{display:block;width:100%;max-height:440px;object-fit:contain;background:var(--bg)}
-.server-event-body{padding:18px 22px}
+.server-event > img{display:block;width:100%;max-height:360px;object-fit:contain;background:var(--bg)}
+.server-event-body{padding:24px clamp(16px,5vw,56px)}
+.server-events-list:has(> li + li) .server-event-body{padding-inline:clamp(54px,7vw,72px);padding-top:46px}
+@media(min-width:700px){
+  .server-event:has(> img){display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);align-content:start;align-items:center}
+  .server-event > img{padding:16px;margin-block:16px;border:1px solid var(--line);border-radius:12px;width:calc(100% - 32px)}
+  .server-events-list:has(> li + li) .server-event:has(> img) .server-event-body{padding-right:20px}
+}
+.server-events .gallery-arrow{width:36px;height:36px}
+.server-events .gallery-track:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 .server-event h3{margin:0;color:var(--white);overflow-wrap:anywhere}
 .server-event-time{display:block;margin-top:4px;color:var(--muted);font-size:13px}</style><link rel="stylesheet" href="./social-links.css"><link rel="stylesheet" href="./winter.css"></head><body id="top"><header class="topbar"><nav class="nav wrap" aria-label="Nawigacja główna">
 <a class="brand" href="./index.html" aria-label="SPEED - strona główna"><img class="winter-brand-logo" src="./speed-winter-logo.jpg" alt="" width="44" height="44"><span class="brand-name">SPEED<small>FIVEM</small></span></a>
@@ -126,7 +135,14 @@
 </section>
 <section class="server-events" id="wydarzenia" aria-labelledby="server-events-title">
   <h2 class="section-title" id="server-events-title">Wydarzenia</h2>
-  <ul class="server-events-list" id="server-events-list" hidden></ul>
+  <div class="gallery-stage">
+    <ul class="gallery-track server-events-list" id="server-events-list" tabindex="0" aria-label="Karuzela wydarzeń" hidden></ul>
+    <div class="gallery-controls" hidden>
+      <button type="button" class="btn gallery-arrow" data-previous aria-label="Poprzednie wydarzenie" aria-controls="server-events-list"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+      <button type="button" class="btn gallery-arrow" data-next aria-label="Następne wydarzenie" aria-controls="server-events-list"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      <button type="button" class="btn" data-pause aria-controls="server-events-list">Pauza</button>
+    </div>
+  </div>
   <p class="section-intro" id="server-events-status">Brak ogłoszonych wydarzeń.</p>
 </section>
 </div></main><footer class="footer"><div class="footer-inner wrap"><span>SPEED · FiveM Server</span><a href="#top">Wróć na górę ↑</a></div></footer><script src="./Background/photos.js"></script><script src="./player-gallery.js"></script><script src="./changelog-data.js"></script><script src="./changelog-format.js"></script><script src="./changelog.js"></script><script src="./events-data.js"></script><script src="./server-events.js"></script></body></html>
