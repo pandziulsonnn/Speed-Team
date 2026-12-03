@@ -1,5 +1,21 @@
 window.changelogEntries = [
   {
+    "url": "https://discord.com/channels/1410778740543455324/1446425020435005451/1578123401309065343",
+    "date": "2026-12-03T18:58:58.987000+00:00",
+    "content": "[/] naprawono recoil na arcade\n[+] dodano synchronizacje pogody\n[/] zmieniono wyglad inventory\n[/] zmieniono lokalizacje tuning menu\n[/] zmieniono tuning menu\n- nowe ui\n- mozliwosc ustawienia stance\n- lepsze dzialanie\n\n@everyone zmiany po restarcie",
+    "author": {
+      "name": "TWI$TUS",
+      "avatar": "https://cdn.discordapp.com/avatars/509396943085109248/77c131370aac5f85fcb2894d2a2c2f84.png?size=64"
+    },
+    "reactions": [
+      {
+        "name": "love",
+        "image": "https://cdn.discordapp.com/emojis/1576713570497073272.png",
+        "count": 4
+      }
+    ]
+  },
+  {
     "url": "https://discord.com/channels/1410778740543455324/1446425020435005451/1578082858399170730",
     "date": "2026-12-03T16:17:52.804000+00:00",
     "content": "## Changelog [regulamin](https://pandziulsonnn.github.io/Speed-Team/regulamin.html):\n**[+]**\n\n**1.5. **Zgłaszanie naruszeń regulaminu. Złamanie zasad przez innego gracza nie zwalnia nikogo z ich przestrzegania. Naruszenia należy zgłaszać administracji przez ticket na Discordzie. Zabrania się odpowiadania własnym złamaniem regulaminu.\n\n**5.13. **Grappler jako wyposażenie służbowe. Grapplera mogą używać wyłącznie funkcjonariusze LSPD i BCSO, zgodnie z zasadami pościgów. Kradzież lub wyniesienie Grapplera może skutkować permanentną blokadą na serwerze.\n\n**2.5. **Zakaz modyfikacji dających przewagę. Zabrania się używania zmodyfikowanych plików Citizen, shaderów i innych dodatków, które dają nieuczciwą przewagę przez wyłączanie mechanik gry, usuwanie lub ukrywanie obiektów (propów) albo zmianę innych elementów rozgrywki.\n\n**5.12.** Limit osób po stronie uciekających. Po stronie uciekających w jednej akcji mogą uczestniczyć maksymalnie dwie osoby.\n\n**4.3. **Nitro podczas pościgu. Podczas pościgu wolno używać wyłącznie nitra zamontowanego za pomocą skryptu serwerowego. Zakaz dotyczy w szczególności nitra wbudowanego w model pojazdu.\n\n**3.8.** Zakaz trash talku. Zabrania się obrażania, wyśmiewania i celowego prowokowania innych graczy, również po zakończeniu akcji.\n\n**3.9.** Czat globalny. Czat globalny służy do krótkich wiadomości związanych z rozgrywką. Zabrania się wyzwisk, zaczepek, publicznych kłótni, spamu i wiadomości niezwiązanych z grą. Dłuższe rozmowy należy przenieść poza czat globalny.\n\n**[-]**\n\n1.2. / 4.1. / 5.1. / 5.2. / 6.1.  / 6.2. / 6.3. \n\n**[/]**\n\n__Połączenie **5.5.** i **5.6. **- o mandatach i limitach ich wystawiania.__\n**5.5. **Unieruchomienie pojazdu i mandat. Jeżeli podczas pościgu prowadzonego przez LSPD lub BCSO pojazd uciekającego zostanie unieruchomiony i dalsza jazda jest niemożliwa, gracz ma obowiązek poddać się funkcjonariuszom i przyjąć mandat.\nPodstawowa kwota mandatu wynosi 5 000 $. Bez uprzedniej zgody administracji łączna kara nałożona na jednego gracza za jedną interakcję nie może przekroczyć tej kwoty. Jeżeli gracz podejmie kilka zleceń w trakcie tego samego pościgu, limit wynosi 5 000 $ za każde podjęte zlecenie i nie wymaga zgody administracji. Przy dwóch zleceniach limit wynosi 10 000 $, a przy trzech 15 000 $. Zabrania się obchodzenia limitu przez wystawianie kilku mandatów za tę samą interakcję.\n\n## Changelog [stronka serwera](https://pandziulsonnn.github.io/Speed-Team/index.html):\n\n**[/]**\n\n- Zmieniono całkowicie wygląd strony\n- Podzielono sekcje **Administracja** na rangi.\n\n\n**[+]**\n- Sekcja **O serwerze:**\n  - Zdjęcia graczy z serwera\n  - Ostatnie 10 changelogów z serwera\n  - Nadchodzące wydarzenia na serwerze\n- Przyciski aby przejść do discorda i tiktoka serwerowego\n\n***Chyba wszystko pozdrawiam Was, a jeżeli chodzi o regulamin i propozycje co do niego lub strony proszę dawać na <#1576635822365605919> ***\n\n@everyone",
