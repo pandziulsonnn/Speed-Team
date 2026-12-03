@@ -1,29 +1,28 @@
-<!DOCTYPE html>
-<html lang="pl">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101114">
-<title>SPEED ● REGULAMIN</title>
-<style>
+<!DOCTYPE html><html lang="pl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101114"><title>SPEED ● ADMINISTRACJA</title><style>
 :root{color-scheme:dark;--bg:#101114;--panel:#17191e;--line:#2a2d35;--muted:#a0a5b1;--text:#e5e7ed;--white:#fafafa;--red:#ff525d;--accent:#e32636;--radius:16px;--nav:74px}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav) + 22px)}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.65 'Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--red);outline-offset:4px}::selection{background:#a52331;color:#fff}[hidden]{display:none!important}.wrap{max-width:1220px;margin:auto;padding-inline:28px}.topbar{position:sticky;top:0;z-index:5;background:#101114f5;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{min-height:var(--nav);display:flex;align-items:center;gap:26px;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}.brand-name{font-weight:950;letter-spacing:1.6px;font-size:23px;font-style:italic;line-height:1}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:2px;font-style:normal;margin-top:5px}.nav-links{display:flex;align-items:center;gap:4px}.nav-links a{font-size:14px;font-weight:650;color:var(--muted);padding:10px 13px;border-radius:8px;white-space:nowrap}.nav-links a:hover,.nav-links a[aria-current]{background:#e3263619;color:#fff}.nav-links a[aria-current]{color:var(--red)}.connect{display:inline-flex;align-items:center;gap:9px;background:var(--accent);color:white;padding:10px 15px;border-radius:9px;font-weight:750;font-size:13px;white-space:nowrap}.connect:hover{background:#fa3545}.icon{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 87% 35%,#7f172c3b,transparent 58%),linear-gradient(110deg,#16171c,#111216);isolation:isolate}.hero:after{content:'';position:absolute;inset:0;z-index:-1;opacity:.27;background:repeating-linear-gradient(124deg,transparent 0 42px,#d935441a 43px 44px,transparent 45px 80px);mask-image:linear-gradient(90deg,transparent 35%,black)}.hero-inner{padding-block:52px 44px}h1{font-size:clamp(34px,5vw,62px);letter-spacing:-.045em;line-height:1.08;margin:13px 0 16px;color:var(--white);font-weight:850}h1 span{color:var(--red)}.hero p{max-width:740px;color:#b9bdc8;margin:0;font-size:15px}.hero-meta{display:flex;gap:10px 20px;flex-wrap:wrap;margin-top:23px;color:var(--muted);font-size:12px}.hero-meta span{display:flex;align-items:center;gap:7px}.hero-meta .icon{width:16px;color:var(--red)}.layout{display:grid;grid-template-columns:244px minmax(0,1fr);gap:30px;padding-block:32px 55px;align-items:start}.sidebar{position:sticky;top:calc(var(--nav) + 25px)}.side-label{font-size:10px;font-weight:800;letter-spacing:1.8px;color:var(--muted);text-transform:uppercase;margin:0 0 11px 11px}.toc{display:grid;gap:4px}.toc a{display:flex;align-items:baseline;gap:11px;padding:10px 11px;color:var(--muted);font-size:13px;font-weight:650;border:1px solid transparent;border-radius:9px;line-height:1.45}.toc a span{color:#777f90;font-size:12px;font-weight:750;flex:none}.toc a:hover,.toc a.active{background:#241c23;border-color:#66313a;color:var(--white)}.toc a.active span{color:var(--red)}.side-note{margin-top:22px;border-top:1px solid var(--line);padding:16px 11px;color:var(--muted);font-size:12px}.side-note strong{color:var(--text);display:block;margin-bottom:5px}.tools{display:flex;gap:10px;margin-bottom:19px}.search{display:flex;align-items:center;gap:11px;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:11px 13px;flex:1;min-width:0;color:var(--muted)}.search:focus-within{border-color:var(--red)}.search input{color:var(--white);background:none;border:0;outline:none!important;min-width:0;width:100%;font-size:14px}.search input::placeholder{color:var(--muted)}.search button{padding:0;background:none;color:var(--muted);border:0;display:grid;place-items:center}.print{display:flex;align-items:center;gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:10px 14px;color:var(--text);font-size:13px;font-weight:650}.print:hover{border-color:var(--red)}.status{font-size:12px;color:var(--muted);margin:-7px 0 13px}.rule-section{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:18px;overflow:hidden}.section-head{padding:21px 23px 17px;border-bottom:1px solid var(--line);display:flex;align-items:flex-start;gap:13px}.section-num{display:grid;place-items:center;background:#e3263617;color:var(--red);border:1px solid #e326363a;border-radius:9px;min-width:43px;height:43px;font-weight:800;font-size:15px}.section-head h2{color:var(--white);font-size:19px;line-height:1.3;margin:1px 0 4px;letter-spacing:-.02em}.section-head p{color:var(--muted);font-size:12px;line-height:1.5;margin:0}.rule-list{list-style:none;padding:0 23px;margin:0}.rule-list li{display:grid;grid-template-columns:42px minmax(0,1fr);gap:12px;border-bottom:1px solid var(--line);padding:14px 0;font-size:14px;line-height:1.7;scroll-margin-top:8px}.rule-list li:last-child{border-bottom:0}.rule-list li:target{background:#e3263612}.sub-id{font-size:12px;font-weight:800;color:var(--red);font-variant-numeric:tabular-nums;padding-top:3px}.sub-id:hover{text-decoration:underline}strong{color:var(--white);font-weight:730}
-.limit-rule-title{margin:0;color:var(--white);font-size:16px;line-height:1.35}
-.limit-rule-copy{margin:5px 0 0;color:var(--muted)}
-.limits{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px;margin:12px 0 3px}
-.limit{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:64px;padding:10px 12px 10px 15px;border:1px solid #6d333d;background:linear-gradient(115deg,#291a22,#16181e 75%);box-shadow:inset 3px 0 #e32636;border-radius:10px;font-size:13px}
-.limit-value{display:inline-flex;align-items:center;gap:7px;flex-shrink:0;color:var(--text);font-size:12px}
-.limit-value b{display:grid;place-items:center;min-width:32px;height:32px;padding:0 6px;border:1px solid #ff525d65;border-radius:8px;background:#ff525d20;color:#ff8991;font-size:19px;line-height:1;font-variant-numeric:tabular-nums}
-.callout{border:1px solid #63303a;border-left:3px solid var(--accent);border-radius:10px;background:#231a20;padding:16px 18px;display:flex;align-items:flex-start;gap:12px;color:#d9d4db;font-size:13px;margin-top:23px}.callout .icon{color:var(--red);margin-top:2px}.callout strong{display:block;margin-bottom:3px}.empty{padding:32px 20px;background:var(--panel);border:1px dashed var(--line);border-radius:var(--radius);text-align:center;color:var(--muted)}.empty strong{display:block;font-size:18px;margin-bottom:5px}.footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:15px;align-items:center;padding-block:20px}.footer a{color:var(--text);font-weight:650}.footer a:hover{color:var(--red)}
-@media(max-width:850px){:root{--nav:116px}.nav{flex-wrap:wrap;gap:0 12px;padding-block:12px}.nav-links{order:3;width:100%;margin-top:8px}.nav-links a{padding:6px 10px}.layout{grid-template-columns:1fr;gap:20px}.sidebar{position:static}.toc{grid-template-columns:repeat(2,minmax(0,1fr))}.side-note{display:none}.hero-inner{padding-block:35px}.wrap{padding-inline:19px}}
-@media(max-width:460px){.wrap{padding-inline:13px}.brand-name{font-size:20px}.connect{font-size:11px;padding:9px 10px}.connect .icon{display:none}.nav-links{justify-content:space-between}.nav-links a{font-size:12px;padding:6px 8px}.toc a{font-size:12px;padding:8px;gap:6px}.section-head{padding:16px 14px;gap:10px}.section-head h2{font-size:17px}.section-num{min-width:36px;height:36px}.rule-list{padding:0 14px}.rule-list li{grid-template-columns:31px minmax(0,1fr);gap:9px;font-size:13px}.print span{display:none}.print{padding:10px}.hero-meta{gap:9px 14px}.footer-inner{align-items:flex-start}.layout{padding-block:24px 35px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{ :root{color-scheme:light;--text:#111;--white:#111;--muted:#555;--line:#ddd;--panel:white;--red:#b51e2b}body{background:white;color:#111;font-size:11pt}.topbar,.sidebar,.tools,.status,.footer a,.hero-meta{display:none!important}.wrap{max-width:none;padding:0}.hero{background:white;border:0}.hero:after{display:none}.hero-inner{padding:0 0 16px}.hero p{color:#444}h1{font-size:28pt}.layout{display:block;padding:0}.rule-section{border-radius:0;margin-bottom:12px}.section-head{break-after:avoid}.rule-list li{break-inside:avoid}.limit,.callout{background:white;color:#111}.limit{box-shadow:none;border-color:#aaa}.limit-value,.limit-value b,.limit-rule-title,.limit-rule-copy{color:#111}.limit-value b{background:white;border-color:#aaa}.callout{break-inside:avoid}.footer-inner{padding:12px 0}}
-.eyebrow{font-weight:800;letter-spacing:2.2px;font-size:11px;text-transform:uppercase;color:var(--red)}</style>
-<link rel="stylesheet" href="./social-links.css"><link rel="stylesheet" href="./winter.css"></head>
-<body id="top">
-<header class="topbar"><nav class="nav wrap" aria-label="Nawigacja główna">
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav) + 22px)}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.65 'Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,Arial,sans-serif}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--red);outline-offset:4px}::selection{background:#a52331;color:#fff}[hidden]{display:none!important}.wrap{max-width:1220px;margin:auto;padding-inline:28px}.topbar{position:sticky;top:0;z-index:5;background:#101114f5;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{min-height:var(--nav);display:flex;align-items:center;gap:26px;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}.brand-name{font-weight:950;letter-spacing:1.6px;font-size:23px;font-style:italic;line-height:1}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:2px;font-style:normal;margin-top:5px}.nav-links{display:flex;align-items:center;gap:4px}.nav-links a{font-size:14px;font-weight:650;color:var(--muted);padding:10px 13px;border-radius:8px;white-space:nowrap}.nav-links a:hover,.nav-links a[aria-current]{background:#e3263619;color:#fff}.nav-links a[aria-current]{color:var(--red)}.connect{display:inline-flex;align-items:center;gap:9px;background:var(--accent);color:white;padding:10px 15px;border-radius:9px;font-weight:750;font-size:13px;white-space:nowrap}.connect:hover{background:#fa3545}.icon{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 87% 35%,#7f172c3b,transparent 58%),linear-gradient(110deg,#16171c,#111216);isolation:isolate}.hero:after{content:'';position:absolute;inset:0;z-index:-1;opacity:.27;background:repeating-linear-gradient(124deg,transparent 0 42px,#d935441a 43px 44px,transparent 45px 80px);mask-image:linear-gradient(90deg,transparent 35%,black)}.hero-inner{padding-block:52px 44px}h1{font-size:clamp(34px,5vw,62px);letter-spacing:-.045em;line-height:1.08;margin:13px 0 16px;color:var(--white);font-weight:850}h1 span{color:var(--red)}.hero p{max-width:740px;color:#b9bdc8;margin:0;font-size:15px}.hero-meta{display:flex;gap:10px 20px;flex-wrap:wrap;margin-top:23px;color:var(--muted);font-size:12px}.hero-meta span{display:flex;align-items:center;gap:7px}.hero-meta .icon{width:16px;color:var(--red)}strong{color:var(--white)}.footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:15px;align-items:center;padding-block:20px}.footer a{color:var(--text);font-weight:650}.footer a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:9px;font-weight:750;font-size:14px;border:1px solid var(--line);background:var(--panel);color:var(--white);transition:background .2s,border-color .2s,transform .2s}.btn:hover{border-color:var(--red);transform:translateY(-2px)}.btn.primary{background:var(--accent);border-color:var(--accent)}.btn.primary:hover{background:#fa3545}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:27px}.section-title{font-size:clamp(23px,3vw,34px);line-height:1.15;letter-spacing:-.035em;color:var(--white);margin:9px 0}.section-intro{color:var(--muted);margin:0}.section-top{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:23px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius)}.content{padding-block:42px 55px}.tag{display:inline-flex;gap:8px;align-items:center;color:var(--muted);font-size:11px;font-weight:750;letter-spacing:1.1px;text-transform:uppercase}.tag:before{content:'';width:7px;height:7px;border-radius:50%;background:var(--red);box-shadow:0 0 12px #ff525d80}.muted{color:var(--muted)}
+@media(max-width:850px){:root{--nav:116px}.nav{flex-wrap:wrap;gap:0 12px;padding-block:12px}.nav-links{order:3;width:100%;margin-top:8px}.nav-links a{padding:6px 10px}.hero-inner{padding-block:35px}.wrap{padding-inline:19px}}
+@media(max-width:460px){.wrap{padding-inline:13px}.brand-name{font-size:20px}.connect{font-size:11px;padding:9px 10px}.connect .icon{display:none}.nav-links{justify-content:space-between}.nav-links a{font-size:12px;padding:6px 8px}.hero-meta{gap:9px 14px}.footer-inner{align-items:flex-start}.content{padding-block:28px 35px}.section-top{align-items:start;flex-direction:column}.btn{padding:11px 14px;font-size:13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+ .team-hero{display:grid;grid-template-columns:1fr 250px;align-items:center;gap:35px}.team-summary{padding:20px 23px;background:linear-gradient(145deg,#2c1d24,#17191e 70%)}.summary-number{font-size:58px;line-height:1.2;font-weight:850;letter-spacing:-.05em;color:var(--white);margin-top:10px;font-variant-numeric:tabular-nums}.summary-line{border-top:1px solid var(--line);margin:15px 0 11px}.team-summary small{color:var(--muted);font-size:12px}.staff-tools{display:flex;gap:12px;margin-bottom:20px}.search{display:flex;align-items:center;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:11px 13px;color:var(--muted);min-width:0}.search{flex:1}.search:focus-within{border-color:var(--red)}.search input{border:0;background:transparent;color:var(--white);font:inherit;font-size:14px;min-width:0;width:100%;outline:none}.search input::placeholder{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:16px}.member{overflow:hidden;position:relative;padding:24px 18px 22px;display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0;transition:border-color .2s,transform .2s;background:radial-gradient(ellipse at 50% 0,#e3263610,transparent 65%),var(--panel)}.member:hover{border-color:#71313d;transform:translateY(-3px)}.member:before{content:'';position:absolute;top:0;left:24px;right:24px;height:2px;background:linear-gradient(90deg,transparent,var(--red),transparent)}.avatar-wrap{width:88px;height:88px;border-radius:22px;border:1px solid #63303a;padding:4px;position:relative;background:#211a20;display:grid;place-items:center;margin-bottom:16px}.avatar{width:100%;height:100%;border-radius:17px;object-fit:cover;position:absolute;inset:4px;width:calc(100% - 8px);height:calc(100% - 8px)}.initials{font-size:28px;font-weight:850;color:var(--red)}.member h4{margin:0;color:var(--white);font-size:18px;overflow-wrap:anywhere;max-width:100%}.username{color:var(--muted);font-size:13px;margin:3px 0 14px;overflow-wrap:anywhere;max-width:100%}.role{font-size:11px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;background:#e3263617;border:1px solid #e326363a;color:var(--red);padding:5px 11px;border-radius:7px;overflow-wrap:anywhere;max-width:100%}.status-box{padding:35px 20px;text-align:center;color:var(--muted)}.status-box .btn{margin-top:14px}.help{padding:22px;display:flex;align-items:center;gap:16px;margin-top:30px}.help h2{font-size:18px;margin:0;color:var(--white)}.help p{font-size:13px;margin:3px 0 0;color:var(--muted)}.help .btn{margin-left:auto;white-space:nowrap}.feature-icon{background:#e3263617;border:1px solid #e326363a;color:var(--red);border-radius:10px;width:44px;height:44px;display:grid;place-items:center;flex:none}@media(max-width:650px){.team-hero{grid-template-columns:1fr;gap:22px}.team-summary{padding:16px 19px}.summary-number{font-size:44px}.staff-tools{flex-direction:column}.help{align-items:flex-start;flex-wrap:wrap}.help .btn{margin-left:0}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.member{padding:19px 10px 16px}.avatar-wrap{width:68px;height:68px}.member h4{font-size:15px}.username{font-size:12px}.role{font-size:10px}}@media(max-width:340px){.grid{grid-template-columns:1fr}}
+.staff-group + .staff-group{margin-top:30px}
+.staff-group h3{margin:0 0 12px;color:var(--white);font-size:20px}
+.eyebrow{font-weight:800;letter-spacing:2.2px;font-size:11px;text-transform:uppercase;color:var(--red)}
+.role-picker{position:relative;min-width:220px}
+.role-trigger{display:flex;align-items:center;gap:12px;width:100%;height:100%;min-height:44px;padding:10px 12px;border:1px solid var(--line);border-radius:11px;background:var(--panel);color:var(--white);text-align:left;font-size:14px;font-weight:650}
+.role-caption{color:var(--muted);font-size:12px;font-weight:500}
+.role-trigger .icon{width:16px;margin-left:auto;color:var(--muted);transition:transform .18s}
+.role-trigger:hover,.role-trigger[aria-expanded=true]{border-color:#9c404d}
+.role-trigger[aria-expanded=true] .icon{transform:rotate(180deg);color:var(--red)}
+.role-options{position:absolute;inset:calc(100% + 6px) 0 auto;z-index:3;display:grid;gap:4px;padding:5px;border:1px solid #66313a;border-radius:12px;background:#191b21;box-shadow:0 12px 30px #0008}
+.role-option{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:38px;padding:7px 10px;border:1px solid transparent;border-radius:8px;background:transparent;color:var(--text);font-size:14px;text-align:left}
+.role-option:hover,.role-option:focus-visible{background:#28232a;border-color:#60303a;outline:none}
+.role-option[aria-selected=true]{background:#e326361c;color:var(--white)}
+.role-option[aria-selected=true]::after{content:'';width:5px;height:9px;margin-right:3px;border:solid var(--red);border-width:0 2px 2px 0;transform:rotate(45deg)}
+</style><link rel="stylesheet" href="./social-links.css"><link rel="stylesheet" href="./winter.css"></head><body id="top"><header class="topbar"><nav class="nav wrap" aria-label="Nawigacja główna">
 <a class="brand" href="./index.html" aria-label="SPEED - strona główna"><img class="winter-brand-logo" src="./speed-winter-logo.jpg" alt="" width="44" height="44"><span class="brand-name">SPEED<small>FIVEM</small></span></a>
-<div class="nav-links"><a href="./index.html">Strona główna</a><a href="./o-serwerze.html">O serwerze</a><a href="./regulamin.html" aria-current="page">Regulamin</a><a href="./administracja.html">Administracja</a></div>
+<div class="nav-links"><a href="./index.html">Strona główna</a><a href="./o-serwerze.html">O serwerze</a><a href="./regulamin.html">Regulamin</a><a href="./administracja.html" aria-current="page">Administracja</a></div>
 <div class="nav-actions"><a class="connect" href="https://cfx.re/join/4d7mz8" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 10 6-10 6z"/></svg>Połącz z serwerem</a><div class="social-links" role="group" aria-label="Media społecznościowe SPEED">
   <a class="social-discord" href="https://discord.gg/Wjmy9BCz3D" target="_blank" rel="noopener noreferrer" aria-label="Discord SPEED" title="Discord">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.32 4.37a19.8 19.8 0 0 0-4.89-1.52.07.07 0 0 0-.07.03c-.21.38-.44.87-.61 1.26a18.3 18.3 0 0 0-5.49 0c-.17-.4-.4-.88-.62-1.26a.08.08 0 0 0-.07-.03 19.7 19.7 0 0 0-4.89 1.52.07.07 0 0 0-.03.03C.53 9.07-.33 13.62.09 18.11c0 .03.02.05.03.06a19.9 19.9 0 0 0 6 3.03.07.07 0 0 0 .08-.03c.46-.62.87-1.28 1.23-1.99a.07.07 0 0 0-.04-.1 13.2 13.2 0 0 1-1.87-.89.07.07 0 0 1-.01-.12l.37-.29a.07.07 0 0 1 .07-.01c3.93 1.8 8.19 1.8 12.07 0a.07.07 0 0 1 .08.01l.38.29a.07.07 0 0 1-.01.12c-.6.35-1.22.64-1.87.89a.07.07 0 0 0-.04.1c.36.71.77 1.37 1.23 1.99a.07.07 0 0 0 .08.03 19.8 19.8 0 0 0 6.01-3.03.07.07 0 0 0 .03-.06c.5-5.19-.84-9.71-3.56-13.71a.06.06 0 0 0-.03-.03ZM8.02 15.33c-1.18 0-2.15-1.08-2.15-2.4 0-1.32.95-2.4 2.15-2.4 1.2 0 2.17 1.08 2.15 2.4 0 1.32-.95 2.4-2.15 2.4Zm7.97 0c-1.18 0-2.15-1.08-2.15-2.4 0-1.32.95-2.4 2.15-2.4 1.2 0 2.17 1.08 2.15 2.4 0 1.32-.93 2.4-2.15 2.4Z"/></svg>
@@ -32,101 +31,93 @@
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 1 1-2-2.75V9.41a6.33 6.33 0 1 0 5.45 6.26V8.74a8.27 8.27 0 0 0 4.82 1.55V6.85a4.84 4.84 0 0 1-1.05-.16Z"/></svg>
   </a>
 </div></div>
-</nav></header>
-<div class="hero"><div class="hero-inner wrap"><div class="eyebrow">SPEED / Zasady rozgrywki</div><h1>Regulamin <span>serwera.</span></h1><p>Dołączenie do rozgrywki oznacza akceptację regulaminu. Nieznajomość zasad nie zwalnia z odpowiedzialności za ich naruszenie.</p><div class="hero-meta"><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h16"/></svg>6 rozdziałów</span><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/><path d="m9 12 2 2 4-4"/></svg>Obowiązuje wszystkich graczy i frakcje</span></div></div></div>
-<div class="layout wrap">
-<aside class="sidebar"><p class="side-label">Spis treści</p><nav class="toc" aria-label="Spis treści"><a href="#ogolne"><span>§ 01</span>Zasady serwera</a><a href="#fairplay"><span>§ 02</span>Uczciwa gra i modyfikacje</a><a href="#roleplay"><span>§ 03</span>Odgrywanie postaci i komunikacja</a><a href="#ekonomia"><span>§ 04</span>Tuning i majątek graczy</a><a href="#poscigi"><span>§ 05</span>Pościgi i interwencje policyjne</a><a href="#bron"><span>§ 06</span>Użycie broni</a></nav><div class="side-note"><strong>Potrzebujesz pomocy?</strong>Sprawy techniczne i naruszenia regulaminu zgłaszaj na ticketcie do Administracji.</div></aside>
-<main id="tresc">
-<div class="tools" id="tools" hidden><div class="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4 4"/></svg><input id="search" type="search" placeholder="Szukaj zasady, np. grappler…" aria-label="Szukaj w regulaminie" autocomplete="off"><button id="clear" type="button" aria-label="Wyczyść wyszukiwanie" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div><button class="print" id="print" type="button" title="Drukuj regulamin" aria-label="Drukuj regulamin"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6z"/></svg><span>Drukuj</span></button></div>
-<p class="status" id="status" role="status" hidden></p>
-<section class="rule-section" id="ogolne" aria-labelledby="h-ogolne">
-<div class="section-head"><span class="section-num">§ 1</span><div><h2 id="h-ogolne">Zasady serwera</h2></div></div>
-<ol class="rule-list">
-<li id="punkt-1-1"><a class="sub-id" href="#punkt-1-1" aria-label="Odnośnik do punktu 1.1">1.1</a><div>Każdy gracz jest zobowiązany do przestrzegania regulaminu, zachowania kultury osobistej oraz poszanowania pozostałych uczestników rozgrywki.</div></li>
-<li id="punkt-1-3"><a class="sub-id" href="#punkt-1-3" aria-label="Odnośnik do punktu 1.3">1.3</a><div>Administracja zastrzega sobie prawo do zmiany regulaminu oraz nakładania blokad również za zachowania nieopisane wprost w regulaminie, jeżeli są one szkodliwe dla serwera lub jego społeczności.</div></li>
-<li id="punkt-1-4"><a class="sub-id" href="#punkt-1-4" aria-label="Odnośnik do punktu 1.4">1.4</a><div>Za mniej poważne naruszenia administracja może zastosować upomnienie, wyrzucenie z serwera (kick) lub blokadę czasową, adekwatnie do przewinienia. Rażące lub celowe naruszanie regulaminu skutkuje <strong>blokadą permanentną</strong>, bez możliwości powrotu na serwer.</div></li>
-<li id="punkt-1-5"><a class="sub-id" href="#punkt-1-5" aria-label="Odnośnik do punktu 1.5">1.5</a><div><strong>Zgłaszanie naruszeń regulaminu.</strong> Naruszenie regulaminu przez jednego gracza nie zwalnia pozostałych z obowiązku przestrzegania zasad. Każde naruszenie należy zgłosić administracji przez ticket na Discordzie. Zabrania się odpowiadania na naruszenie własnym złamaniem regulaminu.</div></li>
-</ol></section>
-<section class="rule-section" id="fairplay" aria-labelledby="h-fairplay">
-<div class="section-head"><span class="section-num">§ 2</span><div><h2 id="h-fairplay">Uczciwa gra i modyfikacje</h2></div></div>
-<ol class="rule-list">
-<li id="punkt-2-1"><a class="sub-id" href="#punkt-2-1" aria-label="Odnośnik do punktu 2.1">2.1</a><div><strong>Zakaz posiadania i używania cheatów.</strong> Zabrania się posiadania, instalowania, przechowywania, uruchamiania, używania oraz udostępniania cheatów, mod menu, niedozwolonych skryptów, makr i innych narzędzi umożliwiających uzyskanie nieuczciwej przewagi w FiveM. Zakaz dotyczy również narzędzi służących do obchodzenia zabezpieczeń serwera. Samo posiadanie takiego oprogramowania stanowi naruszenie regulaminu, niezależnie od tego, czy zostało ono użyte podczas rozgrywki.</div></li>
-<li id="punkt-2-2"><a class="sub-id" href="#punkt-2-2" aria-label="Odnośnik do punktu 2.2">2.2</a><div>Zabrania się celowego wykorzystywania błędów gry (bugów), luk w skryptach oraz innych nieprawidłowości w celu uzyskania przewagi lub nieuczciwego wzbogacenia się. Każdy wykryty błąd należy niezwłocznie zgłosić administracji i powstrzymać się od jego wykorzystywania.</div></li>
-<li id="punkt-2-3"><a class="sub-id" href="#punkt-2-3" aria-label="Odnośnik do punktu 2.3">2.3</a><div>Zabrania się omijania nałożonych blokad (banów), w szczególności poprzez korzystanie z innych kont, zmianę identyfikatorów sprzętowych lub stosowanie innych metod obchodzenia blokad.</div></li>
-<li id="punkt-2-4"><a class="sub-id" href="#punkt-2-4" aria-label="Odnośnik do punktu 2.4">2.4</a><div>Zabrania się podszywania pod członków administracji oraz celowego wprowadzania innych graczy w błąd.</div></li>
-<li id="punkt-2-5"><a class="sub-id" href="#punkt-2-5" aria-label="Odnośnik do punktu 2.5">2.5</a><div><strong>Zakaz modyfikacji dających przewagę.</strong> Zabrania się używania zmodyfikowanych plików Citizen, shaderów i innych dodatków, które dają nieuczciwą przewagę przez wyłączanie mechanik gry, usuwanie lub ukrywanie obiektów (propów) albo zmianę innych elementów rozgrywki.</div></li>
-</ol></section>
-<section class="rule-section" id="roleplay" aria-labelledby="h-roleplay">
-<div class="section-head"><span class="section-num">§ 3</span><div><h2 id="h-roleplay">Odgrywanie postaci i komunikacja</h2></div></div>
-<ol class="rule-list">
-<li id="punkt-3-1"><a class="sub-id" href="#punkt-3-1" aria-label="Odnośnik do punktu 3.1">3.1</a><div>Podczas rozgrywki gracz jest zobowiązany do pozostawania w swojej postaci (IC), z wyjątkiem sytuacji wymagających bezpośredniej interwencji administracji.</div></li>
-<li id="punkt-3-2"><a class="sub-id" href="#punkt-3-2" aria-label="Odnośnik do punktu 3.2">3.2</a><div>Na czacie głosowym w grze zabrania się prowadzenia rozmów pozagrowych (OOC), w tym omawiania klawiszy, regulaminu, decyzji administracji oraz problemów technicznych. Wyjątkiem jest rozmowa z administracją prowadzona na jej polecenie.</div></li>
-<li id="punkt-3-3"><a class="sub-id" href="#punkt-3-3" aria-label="Odnośnik do punktu 3.3">3.3</a><div>Pytania techniczne i zgłoszenia problemów należy kierować do administracji przez ticket na Discordzie.</div></li>
-<li id="punkt-3-4"><a class="sub-id" href="#punkt-3-4" aria-label="Odnośnik do punktu 3.4">3.4</a><div><strong>Zakaz MetaGamingu (MG).</strong> Zabrania się wykorzystywania w grze informacji zdobytych poza rozgrywką, na przykład na Discordzie, w wiadomościach prywatnych lub podczas oglądania transmisji.</div></li>
-<li id="punkt-3-5"><a class="sub-id" href="#punkt-3-5" aria-label="Odnośnik do punktu 3.5">3.5</a><div>Każdą rozpoczętą akcję RP należy rozegrać do końca, niezależnie od jej przebiegu i wyniku, chyba że administracja zdecyduje o jej przerwaniu.</div></li>
-<li id="punkt-3-6"><a class="sub-id" href="#punkt-3-6" aria-label="Odnośnik do punktu 3.6">3.6</a><div>Naruszenie regulaminu przez innego gracza należy zgłosić po zakończeniu akcji, o ile administracja nie zarządzi inaczej. Zabrania się przerywania rozgrywki kłótniami OOC oraz grożenia innym graczom blokadą konta.</div></li>
-<li id="punkt-3-7"><a class="sub-id" href="#punkt-3-7" aria-label="Odnośnik do punktu 3.7">3.7</a><div><strong>Zakaz Combat Logu (CL).</strong> Zabrania się celowego opuszczania serwera podczas trwającej interakcji lub pościgu w celu uniknięcia konsekwencji rozgrywki.</div></li>
-<li id="punkt-3-8"><a class="sub-id" href="#punkt-3-8" aria-label="Odnośnik do punktu 3.8">3.8</a><div><strong>Zakaz trash talku.</strong> Zabrania się obrażania, wyśmiewania i celowego prowokowania innych graczy, również po zakończeniu akcji.</div></li>
-<li id="punkt-3-9"><a class="sub-id" href="#punkt-3-9" aria-label="Odnośnik do punktu 3.9">3.9</a><div><strong>Czat globalny.</strong> Czat globalny służy do krótkich wiadomości związanych z rozgrywką. Zabrania się wyzwisk, zaczepek, publicznych kłótni, spamu i wiadomości niezwiązanych z grą. Dłuższe rozmowy należy przenieść poza czat globalny.</div></li>
-</ol></section>
-<section class="rule-section" id="ekonomia" aria-labelledby="h-ekonomia">
-<div class="section-head"><span class="section-num">§ 4</span><div><h2 id="h-ekonomia">Tuning i majątek graczy</h2></div></div>
-<ol class="rule-list">
-<li id="punkt-4-2"><a class="sub-id" href="#punkt-4-2" aria-label="Odnośnik do punktu 4.2">4.2</a><div>Zabrania się przekazywania majątku pomiędzy własnymi kontami oraz dokonywania transferów poza systemami przewidzianymi przez rozgrywkę.</div></li>
-<li id="punkt-4-3"><a class="sub-id" href="#punkt-4-3" aria-label="Odnośnik do punktu 4.3">4.3</a><div><strong>Nitro podczas pościgu.</strong> Podczas pościgu wolno używać wyłącznie nitra zamontowanego za pomocą skryptu serwerowego. Zakaz dotyczy w szczególności nitra wbudowanego w model pojazdu.</div></li>
-</ol></section>
-<section class="rule-section" id="poscigi" aria-labelledby="h-poscigi">
-<div class="section-head"><span class="section-num">§ 5</span><div><h2 id="h-poscigi">Pościgi i interwencje policyjne</h2></div></div>
-<ol class="rule-list">
-<li id="punkt-5-3"><a class="sub-id" href="#punkt-5-3" aria-label="Odnośnik do punktu 5.3">5.3</a><div><strong>Zakaz VDM.</strong> Zabrania się celowego rozjeżdżania lub potrącania innych graczy, w szczególności podczas wsiadania do pojazdu lub wysiadania z niego.</div></li>
-<li id="punkt-5-4"><a class="sub-id" href="#punkt-5-4" aria-label="Odnośnik do punktu 5.4">5.4</a><div><strong>Strefa Benny’s (Spawn).</strong> Zabrania się uciekania na teren garażu Benny’s (Spawn) podczas aktywności lokalizatora po przejęciu czerwonego auta, tj. przez 3 minuty od jego przejęcia.</div></li>
-<li id="punkt-5-5">
-  <a class="sub-id" href="#punkt-5-5" aria-label="Odnośnik do punktu 5.5">5.5</a>
-  <div id="punkt-5-6">
-    <strong>Unieruchomienie pojazdu i mandat.</strong> Jeżeli podczas pościgu prowadzonego przez LSPD lub BCSO pojazd uciekającego zostanie unieruchomiony i dalsza jazda jest niemożliwa, gracz ma obowiązek poddać się funkcjonariuszom i przyjąć mandat.
-    <p>Podstawowa kwota mandatu wynosi <strong>5 000 $</strong>. Bez uprzedniej zgody administracji łączna kara nałożona na jednego gracza za jedną interakcję nie może przekroczyć tej kwoty. Jeżeli gracz podejmie kilka zleceń w trakcie tego samego pościgu, limit wynosi 5 000 $ za każde podjęte zlecenie i nie wymaga zgody administracji. Przy dwóch zleceniach limit wynosi 10 000 $, a przy trzech 15 000 $. Zabrania się obchodzenia limitu przez wystawianie kilku mandatów za tę samą interakcję.</p>
-  </div>
-</li>
-<li id="punkt-5-7"><a class="sub-id" href="#punkt-5-7" aria-label="Odnośnik do punktu 5.7">5.7</a><div><strong>Stopniowanie działań podczas pościgu.</strong> Stosowanie przez LSPD oraz BCSO manewrów zatrzymujących i urządzenia Grappler musi być adekwatne do zachowania uciekającego oraz eskalować stopniowo wraz z przebiegiem pościgu. Bezwzględnie zabrania się używania Grapplera lub wykonywania manewrów zatrzymujących bezpośrednio po rozpoczęciu pościgu. Uciekającemu należy zapewnić możliwość podjęcia ucieczki, zanim zostaną zastosowane takie środki.</div></li>
-<li id="punkt-5-8">
-  <a class="sub-id" href="#punkt-5-8" aria-label="Odnośnik do punktu 5.8">5.8</a>
-  <div>
-    <h3 class="limit-rule-title">Limity radiowozów</h3>
-    <p class="limit-rule-copy">W jednej interakcji limit radiowozów obowiązuje wspólnie LSPD i BCSO, niezależnie od liczby funkcjonariuszy i ich przynależności do frakcji.</p>
-    <div class="limits">
-      <div class="limit"><strong>Czerwone auto</strong><span class="limit-value"><b>3</b> radiowozy</span></div>
-      <div class="limit"><strong>Reblax</strong><span class="limit-value"><b>4</b> radiowozy</span></div>
-    </div>
-  </div>
-</li>
-<li id="punkt-5-9"><a class="sub-id" href="#punkt-5-9" aria-label="Odnośnik do punktu 5.9">5.9</a><div><strong>Zakaz używania Grapplera podczas akcji Reblax.</strong> Funkcjonariuszom LSPD oraz BCSO bezwzględnie zabrania się używania Grapplera w trakcie interakcji Reblax, niezależnie od etapu i przebiegu pościgu.</div></li>
-<li id="punkt-5-10"><a class="sub-id" href="#punkt-5-10" aria-label="Odnośnik do punktu 5.10">5.10</a><div><strong>Zakaz oddawania Reblaxa podczas pościgu.</strong> Zabrania się dostarczania i oddawania Reblaxa na skupie w trakcie aktywnego pościgu prowadzonego przez LSPD lub BCSO. Oddanie pojazdu jest dozwolone dopiero po zakończeniu pościgu.</div></li>
-<li id="punkt-5-11"><a class="sub-id" href="#punkt-5-11" aria-label="Odnośnik do punktu 5.11">5.11</a><div><strong>Zakaz Cop Baitingu (CB).</strong> Zabrania się celowego prowokowania funkcjonariuszy LSPD lub BCSO wyłącznie w celu wymuszenia interwencji lub rozpoczęcia pościgu, bez uzasadnienia wynikającego z rozgrywki. Dotyczy to w szczególności uporczywego zaczepiania funkcjonariuszy, celowego taranowania radiowozów oraz demonstracyjnego łamania przepisów drogowych w celu sprowokowania reakcji policji. Zakaz nie dotyczy interakcji przewidzianych przez mechaniki serwera.</div></li>
-<li id="punkt-5-12">
-  <a class="sub-id" href="#punkt-5-12" aria-label="Odnośnik do punktu 5.12">5.12</a>
-  <div>
-    <h3 class="limit-rule-title">Limit osób po stronie uciekających</h3>
-    <p class="limit-rule-copy">Po stronie uciekających w jednej akcji mogą uczestniczyć maksymalnie dwie osoby.</p>
-    <div class="limits">
-      <div class="limit"><strong>Uciekający</strong><span class="limit-value"><b>2</b> osoby</span></div>
-    </div>
-  </div>
-</li>
-<li id="punkt-5-13"><a class="sub-id" href="#punkt-5-13" aria-label="Odnośnik do punktu 5.13">5.13</a><div><strong>Grappler jako wyposażenie służbowe.</strong> Grapplera mogą używać wyłącznie funkcjonariusze LSPD i BCSO, zgodnie z punktami <a class="sub-id" href="#punkt-5-7">5.7</a> i <a class="sub-id" href="#punkt-5-9">5.9</a>. Zabrania się kradzieży lub wynoszenia Grapplerów z wyposażenia tych frakcji oraz używania ich przez osoby nieuprawnione. Kradzież lub wyniesienie Grapplera może skutkować permanentną blokadą na serwerze.</div></li>
-</ol></section>
-<section class="rule-section" id="bron" aria-labelledby="h-bron">
-<div class="section-head"><span class="section-num">§ 6</span><div><h2 id="h-bron">Użycie broni</h2></div></div>
-<ol class="rule-list">
-<li id="punkt-6-4"><a class="sub-id" href="#punkt-6-4" aria-label="Odnośnik do punktu 6.4">6.4</a><div><strong>Zakaz RDM.</strong> Posiadanie broni nie uprawnia do atakowania innych graczy bez uzasadnionego powodu wynikającego z prowadzonej akcji RP.</div></li>
-</ol></section>
-<div class="empty" id="empty" hidden><strong>Nie znaleziono pasujących zasad</strong>Spróbuj użyć innego słowa lub numeru punktu.</div>
-<div class="callout"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7h.01"/></svg><div><strong>Fair play przede wszystkim.</strong> Na SPEED liczą się czyste pościgi, dobra zabawa i wzajemny szacunek na drodze.</div></div>
-</main></div>
-<footer class="footer"><div class="footer-inner wrap"><span>SPEED · Regulamin serwera FiveM</span><a href="#top">Wróć na górę ↑</a></div></footer>
+</nav></header><main><section class="hero"><div class="hero-inner wrap team-hero"><div><div class="eyebrow">SPEED / Zespół</div><h1>Administracja <span>SPEED.</span></h1></div><div class="team-summary panel"><span class="tag">Skład administracji</span><div class="summary-number" id="member-count">-</div><span class="muted">Członkowie zespołu</span><div class="summary-line"></div><small id="load-state" role="status">Wczytywanie danych…</small></div></div></section><div class="wrap content"><div class="section-top"><div><h2 class="section-title">Członkowie zespołu</h2></div><span class="tag" id="results-count" hidden></span></div><div class="staff-tools" id="staff-tools" hidden><label class="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4 4"/></svg><input id="staff-search" type="search" placeholder="Szukaj członka zespołu…" aria-label="Szukaj członka zespołu"></label><div class="role-picker" id="role-picker">
+  <button type="button" class="role-trigger" id="role-trigger" aria-haspopup="listbox" aria-expanded="false" aria-controls="role-filter">
+    <span class="role-caption">Rola</span><span id="role-label">Wszystkie role</span>
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+  </button>
+  <div class="role-options" id="role-filter" role="listbox" aria-label="Filtruj według roli" hidden></div>
+</div></div><div id="staff-content" aria-live="polite"><div class="status-box panel">Wczytywanie składu zespołu…</div></div><noscript><p>Do wyświetlenia listy administracji potrzebna jest obsługa JavaScript.</p></noscript><section class="panel help"><div class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v13H9l-5 4zM8 9h8m-8 4h5"/></svg></div><div><h2>Potrzebujesz pomocy?</h2><p>Sprawy techniczne i naruszenia regulaminu zgłaszaj na ticketcie do Administracji.</p></div><a class="btn" href="./regulamin.html">Zobacz regulamin <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></section></div></main><footer class="footer"><div class="footer-inner wrap"><span>SPEED · FiveM Server</span><a href="#top">Wróć na górę ↑</a></div></footer>
 
+<script type='module'>import { staffRoles } from './discord-roles.js';const content=document.getElementById('staff-content'), count=document.getElementById('member-count'), state=document.getElementById('load-state'), tools=document.getElementById('staff-tools'), search=document.getElementById('staff-search'), roles=document.getElementById('role-filter'), results=document.getElementById('results-count');let members=[];
+let selectedRole = '';
+const rolePicker = document.getElementById('role-picker');
+const roleTrigger = document.getElementById('role-trigger');
+const roleLabel = document.getElementById('role-label');
+const roleOptions = [{ id: '', name: 'Wszystkie role' }, ...staffRoles].map(rank => {
+  const option = document.createElement('button');
+  option.type = 'button';
+  option.className = 'role-option';
+  option.setAttribute('role', 'option');
+  option.tabIndex = -1;
+  option.textContent = rank.name;
+  option.addEventListener('click', () => {
+    setRole(rank.id);
+    closeRoles(true);
+    render();
+  });
+  roles.append(option);
+  return { ...rank, option };
+});
 
-<script>
-(()=>{'use strict';const sections=[...document.querySelectorAll('.rule-section')],links=[...document.querySelectorAll('.toc a')],search=document.getElementById('search'),clear=document.getElementById('clear'),status=document.getElementById('status'),empty=document.getElementById('empty');const normalize=s=>s.toLocaleLowerCase('pl').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ł/g,'l');let query='';function updateActive(){const offset=document.querySelector('.topbar').getBoundingClientRect().height+35;const visible=sections.filter(s=>!s.hidden);let current=visible[0];for(const s of visible){if(s.getBoundingClientRect().top<=offset)current=s;}links.forEach(a=>{const active=!!current&&a.hash==='#'+current.id;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});}function filter(){query=normalize(search.value.trim());const terms=query.split(/\s+/).filter(Boolean);let count=0;sections.forEach(s=>{let matches=0;const title=normalize(s.querySelector('.section-head').textContent);s.querySelectorAll('li').forEach(li=>{const text=title+' '+normalize(li.textContent);const match=terms.every(t=>text.includes(t));li.hidden=!match;if(match)matches++;});s.hidden=matches===0;count+=matches;});clear.hidden=!query;status.hidden=!query;status.textContent='Liczba pasujących punktów: '+count;empty.hidden=count!==0;updateActive();}search.addEventListener('input',filter);clear.addEventListener('click',()=>{search.value='';filter();search.focus();});document.getElementById('print').addEventListener('click',()=>window.print());links.forEach(a=>a.addEventListener('click',()=>{if(query){search.value='';filter();}}));window.addEventListener('hashchange',()=>{const el=document.getElementById(location.hash.slice(1));if(el&&el.closest('.rule-section')&&(el.hidden||el.closest('.rule-section').hidden)){search.value='';filter();el.scrollIntoView();}});window.addEventListener('scroll',updateActive,{passive:true});window.addEventListener('resize',updateActive);let printQuery;window.addEventListener('beforeprint',()=>{printQuery=search.value;search.value='';filter();});window.addEventListener('afterprint',()=>{search.value=printQuery||'';filter();});document.getElementById('tools').hidden=false;updateActive();})();
-</script>
-</body>
-</html>
+function setRole(id) {
+  selectedRole = id;
+  for (const { id: value, name, option } of roleOptions) {
+    option.setAttribute('aria-selected', String(value === id));
+    if (value === id) roleLabel.textContent = name;
+  }
+}
+
+function openRoles() {
+  roles.hidden = false;
+  roleTrigger.setAttribute('aria-expanded', 'true');
+  roleOptions.find(({ id }) => id === selectedRole).option.focus();
+}
+
+function closeRoles(restoreFocus = false) {
+  roles.hidden = true;
+  roleTrigger.setAttribute('aria-expanded', 'false');
+  if (restoreFocus) roleTrigger.focus();
+}
+
+roleTrigger.addEventListener('click', () => roles.hidden ? openRoles() : closeRoles());
+roleTrigger.addEventListener('keydown', event => {
+  if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return;
+  event.preventDefault();
+  openRoles();
+});
+roles.addEventListener('keydown', event => {
+  if (event.key === 'Escape') {
+    event.preventDefault();
+    closeRoles(true);
+    return;
+  }
+  const index = roleOptions.findIndex(({ option }) => option === document.activeElement);
+  const target = { ArrowUp: index - 1, ArrowDown: index + 1, Home: 0, End: roleOptions.length - 1 }[event.key];
+  if (target === undefined) return;
+  event.preventDefault();
+  roleOptions[Math.max(0, Math.min(target, roleOptions.length - 1))].option.focus();
+});
+rolePicker.addEventListener('focusout', event => {
+  if (!rolePicker.contains(event.relatedTarget) && !roles.hidden) closeRoles();
+});
+document.addEventListener('pointerdown', event => {
+  if (!rolePicker.contains(event.target) && !roles.hidden) closeRoles();
+});
+setRole('');
+const normalize=s=>String(s).toLocaleLowerCase('pl').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ł/g,'l');function el(tag,cls,text){const node=document.createElement(tag);if(cls)node.className=cls;if(text!==undefined)node.textContent=text;return node;}function message(text,retry=false){const box=el('div','status-box panel',text);if(retry){const line=el('div');const btn=el('button','btn','Spróbuj ponownie');btn.addEventListener('click',load);line.append(btn);box.append(line);}content.replaceChildren(box);}function render(){const q=normalize(search.value.trim()), role=selectedRole;const filtered=members.filter(m=>(!role||m.role.id===role)&&normalize([m.name,m.username,m.role.name].join(' ')).includes(q));results.hidden=false;results.textContent=`Wyświetlono ${filtered.length} z ${members.length}`;if(!filtered.length){message(members.length?'Nie znaleziono pasujących członków zespołu.':'Obecnie brak przypisanych członków zespołu.');return;}const groups=document.createDocumentFragment();
+for(const rank of staffRoles){
+  const rankedMembers=filtered.filter(m=>m.role.id===rank.id);
+  if(!rankedMembers.length)continue;
+  const section=el('section','staff-group');
+  const heading=el('h3','',rank.name);
+  heading.id='staff-role-'+rank.id;
+  section.setAttribute('aria-labelledby',heading.id);
+  const grid=el('div','grid');
+  section.append(heading,grid);
+  groups.append(section);
+  for(const m of rankedMembers){const card=el('article','panel member'), wrap=el('div','avatar-wrap'), initials=el('span','initials',m.name.split(/\s+/).slice(0,2).map(s=>s[0]||'').join('').toUpperCase()||'S');wrap.append(initials);if(m.avatar){try{const url=new URL(m.avatar,location.href);if(['http:','https:'].includes(url.protocol)){const img=el('img','avatar');img.alt='';img.loading='lazy';img.addEventListener('error',()=>img.remove());img.src=url.href;wrap.append(img);}}catch{}}card.append(wrap,el('h4','',m.name),el('p','username',m.username?'@'+m.username.replace(/^@/,''):''),el('span','role',m.role.name));grid.append(card);}
+}
+content.replaceChildren(groups);}async function load(){tools.hidden=true;results.hidden=true;state.textContent='Wczytywanie danych…';count.textContent='-';message('Wczytywanie składu zespołu…');try{const res=await fetch('./staff.json?t='+Date.now());if(!res.ok)throw Error('HTTP '+res.status);const data=await res.json();if(!Array.isArray(data.members))throw Error('Nieprawidłowy format danych');members=data.members.filter(m=>m&&typeof m==='object').map(m=>({name:String(m.name||m.username||'SPEED Team').replace(/[\u2013\u2014]/g,'-'),username:String(m.username||''),role:staffRoles.find(rank=>m.roleId ? rank.id===m.roleId : rank.name===m.role),avatar:String(m.avatar||'')}))
+  .filter(m=>m.role)
+  .sort((a,b)=>a.name.localeCompare(b.name,'pl'));count.textContent=members.length;state.textContent='Lista została wczytana';search.value='';setRole('');tools.hidden=!members.length;render();}catch(err){count.textContent='-';state.textContent='Nie udało się wczytać listy';message('Lista administracji jest obecnie niedostępna. Spróbuj ponownie później.',true);}}search.addEventListener('input',render);load();</script></body></html>
