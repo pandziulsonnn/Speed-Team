@@ -16,7 +16,7 @@ window.changelogEntries = [
       {
         "name": "✅",
         "image": "",
-        "count": 1
+        "count": 2
       }
     ]
   },
