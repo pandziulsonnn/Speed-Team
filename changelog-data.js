@@ -1,5 +1,21 @@
 window.changelogEntries = [
   {
+    "url": "https://discord.com/channels/1410778740543455324/1446425020435005451/1578124198721622140",
+    "date": "2026-12-03T19:02:09.105000+00:00",
+    "content": "[/] przywrocono odcholownik pojazdow co 30 minut",
+    "author": {
+      "name": "TWI$TUS",
+      "avatar": "https://cdn.discordapp.com/avatars/509396943085109248/77c131370aac5f85fcb2894d2a2c2f84.png?size=64"
+    },
+    "reactions": [
+      {
+        "name": "love",
+        "image": "https://cdn.discordapp.com/emojis/1576713570497073272.png",
+        "count": 1
+      }
+    ]
+  },
+  {
     "url": "https://discord.com/channels/1410778740543455324/1446425020435005451/1578123401309065343",
     "date": "2026-12-03T18:58:58.987000+00:00",
     "content": "[/] naprawono recoil na arcade\n[+] dodano synchronizacje pogody\n[/] zmieniono wyglad inventory\n[/] zmieniono lokalizacje tuning menu\n[/] zmieniono tuning menu\n- nowe ui\n- mozliwosc ustawienia stance\n- lepsze dzialanie\n\n@everyone zmiany po restarcie",
@@ -184,22 +200,6 @@ window.changelogEntries = [
         "name": "✅",
         "image": "",
         "count": 1
-      }
-    ]
-  },
-  {
-    "url": "https://discord.com/channels/1410778740543455324/1446425020435005451/1576660489084346523",
-    "date": "2026-11-29T18:05:53.533000+00:00",
-    "content": "[/] Poprawiono Handling modelu Sentineldrift (jakby co pisac czy jeszcze do poprawki)\n[/] Zmieniono w tablecie wyścigowym stawki o które można sie założyć\n[/] Poprawino Handling modelu F440r (jesli nic sie nie zmieni pisac) || @everyone || Zmiany po restarcie!",
-    "author": {
-      "name": "!Mxteuszek",
-      "avatar": "https://cdn.discordapp.com/avatars/459104693965029388/a_508ef2198be641123fbc3cc085951199.gif?size=64"
-    },
-    "reactions": [
-      {
-        "name": "❤️",
-        "image": "",
-        "count": 7
       }
     ]
   }
