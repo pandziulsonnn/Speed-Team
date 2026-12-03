@@ -1,0 +1,73 @@
+.topbar::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 23px;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 27px 12px at 28px 1px, #fff 80%, #edf5ff 94%, transparent) 0 0 / 91px 23px repeat-x,
+    radial-gradient(ellipse 48px 14px at 49px 0, #f8fbff 79%, #e1edfa 94%, transparent) 25px 0 / 151px 23px repeat-x,
+    radial-gradient(ellipse 31px 17px at 32px 0, #eaf3ff 78%, #cbdced 94%, transparent) 59px 0 / 179px 23px repeat-x,
+    radial-gradient(ellipse 64px 10px at 65px 1px, #dfeaf7 90%, transparent) 0 0 / 130px 23px repeat-x,
+    linear-gradient(#fff 0 4px, #edf5ff 5px 6px, transparent 8px);
+  filter: drop-shadow(0 2px 3px #b3d2ee70);
+}
+
+.topbar .nav { position: relative; }
+
+.brand .winter-brand-logo {
+  display: block;
+  width: 44px;
+  height: 44px;
+  flex: none;
+  border: 1px solid #fff3;
+  border-radius: 10px;
+  object-fit: cover;
+  background: #080808;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: min(100%, 300px);
+  z-index: -1;
+  pointer-events: none;
+  opacity: .72;
+  mask-image: linear-gradient(#000 12%, transparent 98%);
+  background-image:
+    radial-gradient(circle at 18px 22px, #fff 1px, transparent 2px),
+    radial-gradient(circle at 84px 67px, #edf5ff 1px, transparent 2.4px),
+    radial-gradient(circle at 128px 42px, #dceaff 1px, transparent 2px),
+    radial-gradient(circle at 43px 100px, #fff .8px, transparent 1.8px),
+    radial-gradient(circle at 107px 24px, #fff 1.6px, #e8f5ff80 2.8px, transparent 4.2px),
+    radial-gradient(circle at 71px 75px, #e1efff99 1.2px, transparent 2.7px);
+  background-size: 149px 116px, 177px 133px, 199px 169px, 111px 127px, 211px 143px, 137px 109px;
+  animation: winter-snowfall 18s linear infinite;
+}
+
+@keyframes winter-snowfall {
+  to { background-position: 149px 232px, 177px 133px, 0 169px, 0 254px, -211px 286px, 137px 218px; }
+}
+
+.winter-hero-logo {
+  display: block;
+  width: min(100%, 380px);
+  height: auto;
+  justify-self: center;
+  border: 1px solid #f3e7ed2e;
+  border-radius: 18px;
+  box-shadow: 0 14px 36px #0005;
+}
+
+@media (max-width: 650px) {
+  .winter-hero-logo { width: min(100%, 320px); }
+}
+
+@media (max-width: 460px) {
+  .brand .winter-brand-logo { width: 34px; height: 34px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero::before { animation: none; }
+}
