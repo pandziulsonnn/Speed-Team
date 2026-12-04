@@ -11,7 +11,27 @@ window.changelogEntries = [
       {
         "name": "love",
         "image": "https://cdn.discordapp.com/emojis/1576713570497073272.png",
-        "count": 2
+        "count": 3
+      },
+      {
+        "name": "✅",
+        "image": "",
+        "count": 1
+      },
+      {
+        "name": "🇵🇱",
+        "image": "",
+        "count": 1
+      },
+      {
+        "name": "🎉",
+        "image": "",
+        "count": 1
+      },
+      {
+        "name": "❤️",
+        "image": "",
+        "count": 1
       }
     ]
   },
