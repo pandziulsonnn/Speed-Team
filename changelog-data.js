@@ -1,5 +1,21 @@
 window.changelogEntries = [
   {
+    "url": "https://discord.com/channels/1410778740543455324/1446425020435005451/1578453208576032909",
+    "date": "2026-12-04T16:49:31.167000+00:00",
+    "content": "## Changelog [regulamin](https://speedfivem.pl/regulamin.html):\n\n**[+]**\n\n**4.4. **Używanie stancerów. Stancery służą wyłącznie do realistycznej korekty ustawienia kół, np. wyrównania ich z obrysem nadwozia. Zabronione jest używanie ich do przeróbek na wzór monster trucków i innych nierealistycznych zmian wyglądu.\n\n@everyone",
+    "author": {
+      "name": "Pandziulson",
+      "avatar": "https://cdn.discordapp.com/avatars/807309009597890580/55845ab795a5b5608545e55e52af1a38.png?size=64"
+    },
+    "reactions": [
+      {
+        "name": "love",
+        "image": "https://cdn.discordapp.com/emojis/1576713570497073272.png",
+        "count": 1
+      }
+    ]
+  },
+  {
     "url": "https://discord.com/channels/1410778740543455324/1446425020435005451/1578124198721622140",
     "date": "2026-12-03T19:02:09.105000+00:00",
     "content": "[/] przywrocono odcholownik pojazdow co 30 minut",
@@ -216,26 +232,5 @@ window.changelogEntries = [
       "avatar": "https://cdn.discordapp.com/avatars/509396943085109248/77c131370aac5f85fcb2894d2a2c2f84.png?size=64"
     },
     "reactions": []
-  },
-  {
-    "url": "https://discord.com/channels/1410778740543455324/1446425020435005451/1576681430912737331",
-    "date": "2026-11-29T19:29:06.454000+00:00",
-    "content": "[/] wprowadzono poprawki dot. gonienia czerwonych pojazdow na mapie\n- pojazd od teraz porusza sie od momentu jego spawnu\n- pojadz nie powinien sie juz teleportowac w czasie jego gonienia\n- zoptymalizowano kazdy aspekt skryptu",
-    "author": {
-      "name": "TWI$TUS",
-      "avatar": "https://cdn.discordapp.com/avatars/509396943085109248/77c131370aac5f85fcb2894d2a2c2f84.png?size=64"
-    },
-    "reactions": [
-      {
-        "name": "❤️",
-        "image": "",
-        "count": 4
-      },
-      {
-        "name": "✅",
-        "image": "",
-        "count": 1
-      }
-    ]
   }
 ];
