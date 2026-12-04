@@ -32,6 +32,11 @@ window.changelogEntries = [
         "name": "❤️",
         "image": "",
         "count": 1
+      },
+      {
+        "name": "💀",
+        "image": "",
+        "count": 1
       }
     ]
   },
