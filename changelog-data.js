@@ -1,5 +1,21 @@
 window.changelogEntries = [
   {
+    "url": "https://discord.com/channels/1410778740543455324/1446425020435005451/1578535963213304010",
+    "date": "2026-12-04T22:18:21.410000+00:00",
+    "content": "[/] naprawiono wczytywanie tego ile sie ma siana w banku\n[/] zmieniono ui banku\n[/] odcholownik nie usuwa juz reblaxa\n[/] rework reblaxa\n- od teraz pojazd widzi pd\n- na oddaniu gracz musi byc oddalony 30 metrow od pd (przebywanie policji na miejscu oddania tylko po to aby celowo zblokowac gracza grozi banem)\n[/] naprawiono bład polegający na tym ze gracz nie moze otworzyc lootboxa",
+    "author": {
+      "name": "TWI$TUS",
+      "avatar": "https://cdn.discordapp.com/avatars/509396943085109248/77c131370aac5f85fcb2894d2a2c2f84.png?size=64"
+    },
+    "reactions": [
+      {
+        "name": "love",
+        "image": "https://cdn.discordapp.com/emojis/1576713570497073272.png",
+        "count": 3
+      }
+    ]
+  },
+  {
     "url": "https://discord.com/channels/1410778740543455324/1446425020435005451/1578453208576032909",
     "date": "2026-12-04T16:49:31.167000+00:00",
     "content": "## Changelog [regulamin](https://speedfivem.pl/regulamin.html):\n\n**[+]**\n\n**4.4. **Używanie stancerów. Stancery służą wyłącznie do realistycznej korekty ustawienia kół, np. wyrównania ich z obrysem nadwozia. Zabronione jest używanie ich do przeróbek na wzór monster trucków i innych nierealistycznych zmian wyglądu.\n\n@everyone",
@@ -247,15 +263,5 @@ window.changelogEntries = [
         "count": 11
       }
     ]
-  },
-  {
-    "url": "https://discord.com/channels/1410778740543455324/1446425020435005451/1576712260380917772",
-    "date": "2026-11-29T21:31:36.772000+00:00",
-    "content": "[+] dodano radio",
-    "author": {
-      "name": "TWI$TUS",
-      "avatar": "https://cdn.discordapp.com/avatars/509396943085109248/77c131370aac5f85fcb2894d2a2c2f84.png?size=64"
-    },
-    "reactions": []
   }
 ];
