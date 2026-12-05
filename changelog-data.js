@@ -1,5 +1,21 @@
 window.changelogEntries = [
   {
+    "url": "https://discord.com/channels/1410778740543455324/1446425020435005451/1578860065786433628",
+    "date": "2026-12-05T19:46:13.485000+00:00",
+    "content": "[+] Dodano nowy samochod str Coupe za lewe papiery!\n[/] Poprawiono handling f440r\n[/] Poprawiono Handling TENFHYC\n@everyone",
+    "author": {
+      "name": "!Mxteuszek",
+      "avatar": "https://cdn.discordapp.com/avatars/459104693965029388/a_508ef2198be641123fbc3cc085951199.gif?size=64"
+    },
+    "reactions": [
+      {
+        "name": "love",
+        "image": "https://cdn.discordapp.com/emojis/1576713570497073272.png",
+        "count": 3
+      }
+    ]
+  },
+  {
     "url": "https://discord.com/channels/1410778740543455324/1446425020435005451/1578535963213304010",
     "date": "2026-12-04T22:18:21.410000+00:00",
     "content": "[/] naprawiono wczytywanie tego ile sie ma siana w banku\n[/] zmieniono ui banku\n[/] odcholownik nie usuwa juz reblaxa\n[/] rework reblaxa\n- od teraz pojazd widzi pd\n- na oddaniu gracz musi byc oddalony 30 metrow od pd (przebywanie policji na miejscu oddania tylko po to aby celowo zblokowac gracza grozi banem)\n[/] naprawiono bład polegający na tym ze gracz nie moze otworzyc lootboxa",
@@ -245,22 +261,6 @@ window.changelogEntries = [
         "name": "❤️",
         "image": "",
         "count": 1
-      }
-    ]
-  },
-  {
-    "url": "https://discord.com/channels/1410778740543455324/1446425020435005451/1577016986850820278",
-    "date": "2026-11-30T17:42:29.224000+00:00",
-    "content": "[+] dodano nowe pause menu\n[+] dodano system arcade\n[+] dodano system usuwania pojazdow co 30 minut\n[+] dodano interior arcade\n[+] dodano nowy system bw\n\nzmiany po rr 19:00",
-    "author": {
-      "name": "TWI$TUS",
-      "avatar": "https://cdn.discordapp.com/avatars/509396943085109248/77c131370aac5f85fcb2894d2a2c2f84.png?size=64"
-    },
-    "reactions": [
-      {
-        "name": "love",
-        "image": "https://cdn.discordapp.com/emojis/1576713570497073272.png",
-        "count": 11
       }
     ]
   }
