@@ -2,7 +2,7 @@ window.changelogEntries = [
   {
     "url": "https://discord.com/channels/1410778740543455324/1446425020435005451/1578979440124231812",
     "date": "2026-12-06T03:40:34.545000+00:00",
-    "content": "[/] Zmieniono auto w skrzynkach za czas gry na calico!\n[/] Zmieniono nagrode za 100h przegranych na serwerze na zr350!\n[/] Zmieniono nagrode season passa na kriegera z italigto!",
+    "content": "[/] Zmieniono auto w skrzynkach za czas gry na calico!\n[/] Zmieniono nagrode za 100h przegranych na serwerze na zr350!\n[/] Zmieniono nagrode season passa na kriegera zamiast italigto!",
     "author": {
       "name": "!Mxteuszek",
       "avatar": "https://cdn.discordapp.com/avatars/459104693965029388/a_508ef2198be641123fbc3cc085951199.gif?size=64"
