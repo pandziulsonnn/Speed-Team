@@ -1,5 +1,5 @@
 {
-  "count": 10,
+  "count": 11,
   "members": [
     {
       "name": "!Mxteuszek",
@@ -24,6 +24,12 @@
       "username": "kyzio2",
       "avatar": "https://cdn.discordapp.com/avatars/597703894818357250/2d6268e65ab1d5629f6bcc6b3964f78e.png?size=128",
       "roleId": "1436893811589517391"
+    },
+    {
+      "name": "Luzi",
+      "username": "luzi_ii",
+      "avatar": "https://cdn.discordapp.com/avatars/475438956792774696/f0d7478f6f79b1ef3251c5377e59d9ce.png?size=128",
+      "roleId": "1436894135901487246"
     },
     {
       "name": "Maciass",
