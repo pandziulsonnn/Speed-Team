@@ -27,7 +27,7 @@ window.changelogEntries = [
       {
         "name": "love",
         "image": "https://cdn.discordapp.com/emojis/1576713570497073272.png",
-        "count": 11
+        "count": 12
       }
     ]
   },
@@ -59,7 +59,7 @@ window.changelogEntries = [
       {
         "name": "love",
         "image": "https://cdn.discordapp.com/emojis/1576713570497073272.png",
-        "count": 8
+        "count": 9
       },
       {
         "name": "✅",
@@ -116,7 +116,7 @@ window.changelogEntries = [
       {
         "name": "love",
         "image": "https://cdn.discordapp.com/emojis/1576713570497073272.png",
-        "count": 11
+        "count": 12
       },
       {
         "name": "🇩",
@@ -167,7 +167,7 @@ window.changelogEntries = [
       {
         "name": "love",
         "image": "https://cdn.discordapp.com/emojis/1576713570497073272.png",
-        "count": 7
+        "count": 8
       },
       {
         "name": "✅",
@@ -188,7 +188,7 @@ window.changelogEntries = [
       {
         "name": "love",
         "image": "https://cdn.discordapp.com/emojis/1576713570497073272.png",
-        "count": 7
+        "count": 8
       },
       {
         "name": "❌",
@@ -209,7 +209,7 @@ window.changelogEntries = [
       {
         "name": "love",
         "image": "https://cdn.discordapp.com/emojis/1576713570497073272.png",
-        "count": 16
+        "count": 17
       }
     ]
   },
@@ -225,7 +225,7 @@ window.changelogEntries = [
       {
         "name": "love",
         "image": "https://cdn.discordapp.com/emojis/1576713570497073272.png",
-        "count": 10
+        "count": 11
       }
     ]
   }
