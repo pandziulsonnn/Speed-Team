@@ -1,5 +1,26 @@
 window.changelogEntries = [
   {
+    "url": "https://discord.com/channels/1410778740543455324/1446425020435005451/1581032404552777770",
+    "date": "2026-12-11T19:38:19.407000+00:00",
+    "content": "[+] Dodano nowe samochody do car dealera plus klasy!\n[+] Dodano samochod swiateczny do car dealera! szukajcie w zakladce auta na koncu!\n[+] Dodano eup dla lspd + bcso (szukajcie od konca)\n\n[+] dodano nowa aktywnosc Napad na sklep!\n DODANO NOWĄ AKTYWNOŚĆ NAPADY NA KASETKI!\nNa serwerze pojawiła się nowa aktywność, w której liczą się umiejętności jazdy, współpraca oraz szybkie podejmowanie decyzji!\n\n Jak rozpocząć napad?\nUdaj się do jednego z miejsc napadu.\nZbierz ekipę składającą się maksymalnie z 4 osób.\nWybierz własny pojazd do ucieczki.\nWykonaj minigierkę hakowania.\nPoczekaj na przygotowanie jednostek policji i rozpocznij ucieczkę!\n\n Zasady pościgu:\nMaksymalny czas pościgu wynosi 10 minut.\nOddalenie się od wszystkich ścigających jednostek na ponad 500 metrów przez 3 sekundy oznacza udaną ucieczkę.\nJazda poniżej 10 km/h przez 10 sekund oznacza przegraną.\nOpuszczenie pojazdu skutkuje przegraną całej ekipy.\nPolicja nie posiada lokalizatora GPS pojazdu uciekających.\n\n Nagrody i konsekwencje:\nZa udaną ucieczkę każdy członek ekipy otrzymuje nagrody.\nW przypadku złapania każdy uczestnik napadu traci 5 000 $.\nPolicjanci za skuteczne zatrzymanie otrzymują po 5 000 $.\n\n System policyjny:\nDedykowany interfejs zgłoszeń.\nMożliwość przyjmowania i odrzucania napadów.\nUdział w pościgach własnymi pojazdami.\nMożliwość odbywania maksymalnie 3 napadów jednocześnie na serwerze.\n\nCzy uda Ci się zgubić policję, czy to właśnie Ty zostaniesz kolejnym zatrzymanym?\n\nPowodzenia na ulicach Los Santos! \n\n[/] Zmiana samochodu za lewe papiery! Coquette X wjezdza na rejony!\n|| @everyone || SERWER ON!",
+    "author": {
+      "name": "!Mxteuszek",
+      "avatar": "https://cdn.discordapp.com/avatars/459104693965029388/a_508ef2198be641123fbc3cc085951199.gif?size=64"
+    },
+    "reactions": [
+      {
+        "name": "love",
+        "image": "https://cdn.discordapp.com/emojis/1576713570497073272.png",
+        "count": 2
+      },
+      {
+        "name": "🔥",
+        "image": "",
+        "count": 1
+      }
+    ]
+  },
+  {
     "url": "https://discord.com/channels/1410778740543455324/1446425020435005451/1578979440124231812",
     "date": "2026-12-06T03:40:34.545000+00:00",
     "content": "[/] Zmieniono auto w skrzynkach za czas gry na calico!\n[/] Zmieniono nagrode za 100h przegranych na serwerze na zr350!\n[/] Zmieniono nagrode season passa na kriegera zamiast italigto!",
@@ -210,22 +231,6 @@ window.changelogEntries = [
         "name": "love",
         "image": "https://cdn.discordapp.com/emojis/1576713570497073272.png",
         "count": 17
-      }
-    ]
-  },
-  {
-    "url": "https://discord.com/channels/1410778740543455324/1446425020435005451/1577372976343421001",
-    "date": "2026-12-01T17:17:03.733000+00:00",
-    "content": "[+] Nowy hud\n- mozliwosc ustawienia koloru w hudzie\n- kompletnie nowy styl\n- mozliwosc przestawiania elementow hud\n- 3 style hudu\n[+] nowe radial menu\n- dodatkowo zmniejszylismy troche tych rzeczy tam bo nie bylo az tak potrzebne\n[+] nowy chat\n- przerobione ui\n- global chat\n[/] przerzucono radiocar do radial menu (nie trzeba wpisywac komendy)\n[/] zmieniono kolorystyke radiocar na serwerowa\n\n@everyone zmiany po rr",
-    "author": {
-      "name": "TWI$TUS",
-      "avatar": "https://cdn.discordapp.com/avatars/509396943085109248/77c131370aac5f85fcb2894d2a2c2f84.png?size=64"
-    },
-    "reactions": [
-      {
-        "name": "love",
-        "image": "https://cdn.discordapp.com/emojis/1576713570497073272.png",
-        "count": 11
       }
     ]
   }
