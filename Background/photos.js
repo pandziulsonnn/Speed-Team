@@ -1,0 +1,22 @@
+window.playerPhotoPaths = [
+  "./Background/background1.webp",
+  "./Background/background2.webp",
+  "./Background/background3.webp",
+  "./Background/background4.webp",
+  "./Background/background5.webp",
+  "./Background/background6.webp",
+  "./Background/background7.webp",
+  "./Background/background8.webp",
+  "./Background/background9.webp",
+  "./Background/background10.webp",
+  "./Background/background11.webp",
+  "./Background/background12.webp",
+  "./Background/background13.webp",
+  "./Background/background14.webp",
+  "./Background/background15.webp",
+  "./Background/background16.webp",
+  "./Background/background17.webp",
+  "./Background/background18.webp",
+  "./Background/background19.webp",
+  "./Background/background20.webp"
+];
