@@ -48,30 +48,9 @@ function setupCarousel(gallery, track, status) {
 
   update();
   setInterval(() => {
-    if (!visible || paused || motion.matches || document.hidden) return;
+    if (track.closest("dialog") || !visible || paused || motion.matches || document.hidden) return;
     if ((hover.matches && gallery.matches(':hover')) || gallery.querySelector(':focus-visible')) return;
     if (performance.now() - lastScroll >= 5000) move(1);
   }, 250);
   return update;
 }
-
-(() => {
-  const gallery = document.getElementById('player-gallery');
-  const track = document.getElementById('player-photos');
-  const update = setupCarousel(gallery, track, gallery.querySelector('.gallery-status'));
-  const photos = window.playerPhotoPaths ?? [];
-  photos.forEach((source, index) => {
-    const slide = document.createElement('li');
-    const image = document.createElement('img');
-    image.alt = `Zdjęcie gracza ${index + 1}`;
-    image.loading = 'lazy';
-    image.addEventListener('error', () => {
-      slide.remove();
-      update();
-    });
-    image.src = source;
-    slide.append(image);
-    track.append(slide);
-  });
-  update();
-})();

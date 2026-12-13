@@ -7,22 +7,34 @@
     if (entries) status.textContent = 'Brak wpisów w changelogu.';
     return;
   }
-
   const formatDate = new Intl.DateTimeFormat('pl-PL', {
     dateStyle: 'long',
     timeZone: 'Europe/Warsaw',
   });
-  for (const entry of entries) {
+  function portrait(author) {
+    const box = document.createElement('span');
+    box.className = 'portrait';
+    box.setAttribute('aria-hidden', 'true');
+    const img = document.createElement('img');
+    img.alt = '';
+    img.onerror = () => { box.textContent = author.name.match(/[\p{L}\p{N}]/u)?.[0].toUpperCase() || 'S'; };
+    img.src = author.avatar;
+    box.append(img);
+    return box;
+  }
+
+  for (const entry of [...entries].sort((a,b) => Date.parse(b.date)-Date.parse(a.date)).slice(0,15)) {
     const item = document.createElement('li');
+    item.id = 'post-' + (entry.id || entry.url.split('/').pop());
     item.className = 'panel changelog-entry';
 
     const meta = document.createElement('div');
     meta.className = 'changelog-meta';
     const link = document.createElement('a');
-    link.href = entry.url;
-    link.target = '_blank';
+    link.href = entry.url || '#' + item.id;
+    if (entry.url) link.target = '_blank';
     link.rel = 'noopener noreferrer';
-    link.title = 'Otwórz wiadomość na Discordzie';
+    link.title = entry.url ? 'Otwórz wiadomość na Discordzie' : 'Odnośnik do wpisu';
     const date = document.createElement('time');
     date.dateTime = entry.date;
     date.textContent = formatDate.format(new Date(entry.date));
@@ -30,10 +42,7 @@
 
     const author = document.createElement('div');
     author.className = 'changelog-author';
-    const avatar = document.createElement('img');
-    avatar.src = entry.author.avatar;
-    avatar.alt = '';
-    avatar.loading = 'lazy';
+    const avatar = portrait(entry.author);
     const identity = document.createElement('div');
     const name = document.createElement('strong');
     name.textContent = entry.author.name.replace(/[\u2013\u2014]/g, '-');
@@ -48,11 +57,13 @@
       for (const reaction of entry.reactions) {
         const badge = document.createElement('li');
         badge.className = 'changelog-reaction';
+        badge.title = reaction.image ? ':' + reaction.name + ':' : reaction.name;
         const emoji = document.createElement(reaction.image ? 'img' : 'span');
         if (reaction.image) {
+          emoji.onerror = () => emoji.replaceWith(document.createTextNode(badge.title));
           emoji.src = reaction.image;
-          emoji.alt = reaction.name;
-          emoji.loading = 'lazy';
+          emoji.alt = badge.title;
+          
         } else {
           emoji.textContent = reaction.name;
         }
@@ -70,7 +81,18 @@
     item.append(meta, content);
     list.append(item);
   }
+  function revealPost() {
+    const post = document.getElementById(location.hash.slice(1));
+    if (post && post.parentNode === list) {
+
+      post.scrollIntoView();
+    }
+  }
+  window.addEventListener('hashchange', revealPost);
   status.hidden = true;
   list.hidden = false;
   more.hidden = false;
+  revealPost();
 })();
+
+

@@ -134,7 +134,16 @@ function renderChangelogText(container, message) {
           paragraph = document.createElement('p');
           parent.append(paragraph);
         }
-        appendInline(paragraph, line);
+        const marker = line.match(/^(?:\*\*)?\[([+/-])\](?:\*\*)?\s*/);
+        if (marker) {
+          const badge = document.createElement('span');
+          const labels = {'+': ['added','Dodano'], '/': ['changed','Zmieniono'], '-': ['removed','Usunięto']};
+          const [type, text] = labels[marker[1]];
+          badge.className = 'change-tag ' + type;
+          badge.textContent = text;
+          paragraph.append(badge, ' ');
+        }
+        appendInline(paragraph, line.slice(marker?.[0].length || 0));
       }
     }
   }
