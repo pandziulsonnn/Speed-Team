@@ -55,7 +55,7 @@ if (copy) {
     index = (n + total) % total;
     const image = new Image();
     image.alt = 'Zdjęcie gracza ' + (index + 1);
-    image.className = paths[index].endsWith('/image5.png') ? 'cover' : 'regular';
+    image.className = 'regular';
     image.onload = () => {
       if (request !== generation) return;
       scenes.replaceChildren(image);
@@ -111,13 +111,16 @@ if (copy) {
       .then(response => response.ok ? response.json() : [])
       .then(files => {
         const current = paths[index];
-        const found = files.filter(f => f.type === 'file' && /\.(avif|gif|jpe?g|png|webp)$/i.test(f.name))
+        const found = files.filter(f => f.type === 'file' && /^background[1-9]\d*\.webp$/i.test(f.name))
           .map(f => './Background/' + encodeURIComponent(f.name))
           .sort((a,b) => a.localeCompare(b,'pl',{numeric:true}));
         if (!found.length || found.length >= 1000 || found.join() === paths.join()) return;
-        paths.splice(0,paths.length,...found);
+        const merged = [...new Set([...paths, ...found])].sort((a,b) => a.localeCompare(b,'pl',{numeric:true}));
+        if (merged.join() === paths.join()) return;
+        paths.splice(0,paths.length,...merged);
         frames.replaceChildren();
         showScene(Math.max(0,paths.indexOf(current)));
       }).catch(() => {});
   }
 }
+
